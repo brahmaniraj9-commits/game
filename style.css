@@ -1,0 +1,85 @@
+/* BACKGROUND WITH LINEAR GRADIENT */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #ff7eb3, #65c7f7, #0052d4);
+    background-size: 300% 300%;
+    animation: gradientMove 10s ease infinite;
+}
+
+/* Smooth moving gradient animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* GAME PANEL */
+.game-container {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 25px;
+    border-radius: 10px;
+    backdrop-filter: blur(6px);
+    text-align: center;
+    display: block;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 110px);
+    grid-gap: 8px;
+    margin-top: 20px;
+}
+
+.cell {
+    width: 110px;
+    height: 110px;
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(3px);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.cell:hover {
+    background: rgba(255,255,255,0.9);
+}
+
+/* RESULT SCREEN */
+.result-screen {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255,255,255,0.25);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.result-screen h1 {
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+}
+
+#newGameBtn {
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    border: none;
+    background-color: #28a745;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#newGameBtn:hover {
+    background-color: #1e7e34;
+}
